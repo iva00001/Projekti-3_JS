@@ -48,23 +48,23 @@ Kirjoita lyhyet käyttöohjeet sovellukselle.
 
 ## Kuvakaappaukset
 
-[Kuvakaappaus sovelluksesta]
+<img src="image.png">
 
 ## Oma arvio ja oppimisen reflektointi
 
 Pohdi työtäsi ja oppimisprosessiasi.
 
-- Missä onnistuin? Sivuston toimivuus
-- Mikä oli haastavaa? Parityöskentely GitHubissa ja Netlify käyttö
-- Mitä parantaisin, jos aikaa olisi enemmän? Olisimme lisänneet uusia suodatus- ja järjestelyominaisuuksia
-- Mitä opin HTML:stä, CSS:stä, JavaScriptistä ja DOM-skriptauksesta? Paransimme JavaScriptin käyttöä ja sen ymmärrystä
-- Mikä jäi epäselväksi tai mistä haluaisin oppia lisää? GitHub
+- Missä onnistuin? Sivuston toimivuus, ja koodaminen.
+- Mikä oli haastavaa? Lisätä eri formatteja, erityisesti kuvien lisääminen (jotain siinä meni väärin)
+- Mitä parantaisin, jos aikaa olisi enemmän? Lisäsisin audion ja ehkä tekisin niin että idea bord:in inspiraatiot voisi siirtää hiirellä kuin ne olisivat ideointi lappuja. Ja vielä jotta syöttämä teksti näkyisi kokonaan, jos se on pitkä.
+- Mitä opin HTML:stä, CSS:stä, JavaScriptistä ja DOM-skriptauksesta? Videoiden ja url-tiedostojen lisääminen sivustolle.
+- Mikä jäi epäselväksi tai mistä haluaisin oppia lisää? Miten voisi lisätä helpommin videon ilman sitä, että teen sen kokonaan koodilla. Eli tässä projektissa käytettyjen taitojen kehitys.
 - Oma arvio projektista: **8/10 pistettä**
 
 ## Lähteet ja kiitokset
 
 - Käytetty tekoälytyökalu: ChatGpt
-  - Miten työkalua käytettiin: Auttoi Netlify-yhdistyksen kanssa
+  - Miten työkalua käytettiin: Auttoi kuvien toimimisessa sivulla ja auttoi url-kanssa
 
   ## Lisenssi
 
