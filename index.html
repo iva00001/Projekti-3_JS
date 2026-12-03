@@ -15,28 +15,40 @@
     <main>
         <form id="todoForm" novalidate>
             <div>
-                <label for="taskInput">Lisää idea:</label>
-                <input type="text" id="taskInput" maxlength="100" autocomplete="off">
-                <small id="taskError" style="color:#e74c3c;"></small>
-            </div>
-            <div>
                 <label for="formatSelect">Inspiraatioesittelyn muoto:</label>
                 <select id="formatSelect">
                     <option value="text">Teksti</option>
                     <option value="photo">Kuva</option>
-                    <option value="link">Linkki</option>
-                    <option value="audio">Musiikki/Ääni</option>
+                    <option value="video">Video</option>
+                    <option value="link">Linkki toiseen sivustoon</option>
                 </select>
+            </div>
+            <div>
+                <label for="taskInput">Lisää idea:</label>
+                <input type="text" id="taskInput" maxlength="100" autocomplete="off">
+                <small id="taskError" style="color:#e74c3c;"></small>
+            </div>
+            <div id="mediaUrlGroup" hidden>
+                <label id="mediaUrlLabel" for="mediaUrlInput">Median URL:</label>
+                <input type="url" id="mediaUrlInput" placeholder="https://..." autocomplete="url">
+                <small id="mediaHelp"></small>
+            </div>
+            <div id="mediaFileGroup" hidden>
+                <label for="mediaFileInput">Tai lataa tiedosto:</label>
+                <input type="file" id="mediaFileInput">
+                <small>Valitse joko URL tai tiedosto, älä molempia.</small>
             </div>
             <button type="submit">➕ Lisää idea</button>
         </form>
+        <p id="appError" role="alert" hidden></p>
 
         <div>
             <span id="activeCount">0</span> aktiivista
             <button type="button" class="filter-btn" data-filter="all">Kaikki</button>
+            <button type="button" class="filter-btn" data-filter="text">Tekstit</button>
             <button type="button" class="filter-btn" data-filter="photo">Kuvat</button>
+            <button type="button" class="filter-btn" data-filter="video">Videot</button>
             <button type="button" class="filter-btn" data-filter="link">Linkit</button>
-            <button type="button" class="filter-btn" data-filter="audio">Musiikit/Äänet</button>
             <button type="button" id="clearDoneBtn">🗑️ Tyhjennä ideoita</button>
         </div>
 

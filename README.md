@@ -12,10 +12,10 @@ Idea board on sovellus luoville ihmisille ja niille jotka haluavat saada kaiken 
 
 Listaa vähintään kolme sovellukseesi suunniteltua toimintoa:
 
-- Toiminto 1 Lisätä kuvia, tekstiä, linkkejä toisille sivulle, videoita ja audiota
-- Toiminto 2 Tallentaa niitä locanstoreen
+- Toiminto 1 Lisätä tekstiä ja lisätä kuvia, linkkejä ja videoita URL-osoitteina tai tiedostoina
+- Toiminto 2 Tallentaa ideat localStorageen ja ladatut mediatiedostot IndexedDB:hen
 - Toiminto 3 Poistaa niitä tarvittaessa
-- Toiminta 4 Sudattaa kuvia, tekstiä, linkkejä toisille sivulle, videoita ja audiota omiin ryhmiin
+- Toiminta 4 Suodattaa kuvia, tekstiä, linkkejä toisille sivulle ja videoita omiin ryhmiin
 
 ### Rautalankamalli / luonnos
 
@@ -28,7 +28,7 @@ Listaa vähintään kolme sovellukseesi suunniteltua toimintoa:
 - **Projektin videoesittely:** 
 ## Tietoja sovelluksesta
 
-**[Idea board]** on verkkosovellus, johon voi lisätä inspiraatio kuvia, tekstiä, linkkejä toisille sivulle, videoita ja audiota 
+**[Idea board]** on verkkosovellus, johon voi lisätä inspiraatio kuvia, tekstiä, linkkejä toisille sivulle ja videoita
 
 ## Teknologiat
 
@@ -43,16 +43,12 @@ Kuvaile, mitä teknologioita käytit ja mikä niiden rooli oli projektissasi.
 Kirjoita lyhyet käyttöohjeet sovellukselle.
 
 1. Avaa julkaistu sovellus yllä olevasta linkistä.
-2. Valitse haluatko lisätä sivustolle inspiraatio kuvan, tekstin, linkin toiselle sivulle, videon tai audion.
-3. Inspiroi, lisää muita, suodata niitä omiin ryhmiin tai poista.
+2. Valitse idean muoto. Kuvalle ja videolle voit lisätä URL-osoitteen tai ladata tiedoston. Videoihin käy YouTube-linkki tai suora videotiedoston URL.
+3. Lisää idea ja sen media. Tallennetun idean muotoa ei voi vaihtaa; voit suodattaa ideoita tai poistaa niitä.
 
 ## Kuvakaappaukset
 
 [Kuvakaappaus sovelluksesta]
-
-## Tunnetut virheet / puutteet
-
-Albumin kannessa ei näy sen kuuntelijoiden määrä ja albumin sisällä ei näy julkaistuksen päivämäärä
 
 ## Oma arvio ja oppimisen reflektointi
 
@@ -60,7 +56,7 @@ Pohdi työtäsi ja oppimisprosessiasi.
 
 - Missä onnistuin? Sivuston toimivuus
 - Mikä oli haastavaa? Parityöskentely GitHubissa ja Netlify käyttö
-- Mitä parantaisin, jos aikaa olisi enemmän? Olisimme lisäneet function jolla pääse suoraan kuuntelemaan kappalleen 
+- Mitä parantaisin, jos aikaa olisi enemmän? Olisimme lisänneet uusia suodatus- ja järjestelyominaisuuksia
 - Mitä opin HTML:stä, CSS:stä, JavaScriptistä ja DOM-skriptauksesta? Paransimme JavaScriptin käyttöä ja sen ymmärrystä
 - Mikä jäi epäselväksi tai mistä haluaisin oppia lisää? GitHub
 - Oma arvio projektista: **8/10 pistettä**
@@ -68,7 +64,7 @@ Pohdi työtäsi ja oppimisprosessiasi.
 ## Lähteet ja kiitokset
 
 - Käytetty tekoälytyökalu: ChatGpt
-  - Miten työkalua käytettiin: Auttoi Netlify yhdistyksen kanssa. Se ehdotti lisätä pikavalinnan suosittuille artistteille
+  - Miten työkalua käytettiin: Auttoi Netlify-yhdistyksen kanssa
 
   ## Lisenssi
 

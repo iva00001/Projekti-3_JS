@@ -48,6 +48,29 @@ header h1 {
 
 .hidden { display: none !important; }
 
+#todoList {
+  list-style: none;
+}
+
+.idea-media {
+  max-width: min(100%, 560px);
+  margin-top: 0.75rem;
+}
+
+.idea-media img,
+.idea-media video,
+.idea-media iframe {
+  display: block;
+  width: 100%;
+  max-height: 420px;
+  border: 0;
+  border-radius: 8px;
+}
+
+.idea-media iframe {
+  aspect-ratio: 16 / 9;
+}
+
 /* Responsiivisuus */
 @media (max-width: 600px) {
   body { padding: 1rem; }
