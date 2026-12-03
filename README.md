@@ -23,7 +23,7 @@ Listaa vähintään kolme sovellukseesi suunniteltua toimintoa:
 
 ## Verkkolinkit
 
-- **Julkaistu sovellus:** 
+- **Julkaistu sovellus:** https://ideaboard-project-3.netlify.app
 - **GitHub-repositorio:** https://github.com/iva00001/Projekti-3_JS/blob/main/README.md
 - **Projektin videoesittely:** 
 ## Tietoja sovelluksesta
