@@ -3,8 +3,7 @@ console.log("script.js ladattu");
 const form = document.querySelector("#todoForm");
 const taskInput = document.querySelector("#taskInput");
 const taskError = document.querySelector("#taskError");
-const prioritySelect = document.querySelector("#prioritySelect");
-const dueDate = document.querySelector("#dueDate");
+const formatSelect = document.querySelector("#formatSelect");
 const todoList = document.querySelector("#todoList");
 const activeCount = document.querySelector("#activeCount");
 const emptyMessage = document.querySelector("#emptyMessage");
@@ -23,7 +22,7 @@ form.addEventListener("submit", (event) => {
     const text = taskInput.value.trim();
 
     if (text.length < 2) {
-        taskError.textContent = "Tehtävän nimi tarvitsee vähintään 2 merkkiä.";
+        taskError.textContent = "Idea tarvitsee vähintään 2 merkkiä.";
         taskInput.style.borderColor = "#e74c3c";
         return;
     }
@@ -34,8 +33,7 @@ form.addEventListener("submit", (event) => {
     todos.push({
         id: Date.now(),
         text: text,
-        priority: prioritySelect.value,
-        due: dueDate.value || null,
+        format: formatSelect.value,
         done: false
     });
 
@@ -49,12 +47,13 @@ function render() {
     todoList.innerHTML = "";
 
     const filtered = todos.filter(t => {
-        if (currentFilter === "active") return !t.done;
-        if (currentFilter === "done") return t.done;
-        return true;
+        return currentFilter === "all" || (t.format || "text") === currentFilter;
     });
 
     emptyMessage.style.display = filtered.length ? "none" : "block";
+    filterBtns.forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.filter === currentFilter);
+    });
 
     filtered.forEach(todo => {
         const li = document.createElement("li");
@@ -71,7 +70,8 @@ function render() {
         });
 
         const span = document.createElement("span");
-        span.textContent = todo.text + (todo.due ? ` (${todo.due})` : "");
+        const format = Array.from(formatSelect.options).find(option => option.value === (todo.format || "text"));
+        span.textContent = `${todo.text} (${format ? format.textContent : "Teksti"})`;
         if (todo.done) span.style.textDecoration = "line-through";
 
         const del = document.createElement("button");
@@ -97,8 +97,6 @@ function save() {
 
 filterBtns.forEach(btn => {
     btn.addEventListener("click", () => {
-        filterBtns.forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
         currentFilter = btn.dataset.filter;
         render();
     });

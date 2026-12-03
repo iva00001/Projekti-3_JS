@@ -15,30 +15,28 @@
     <main>
         <form id="todoForm" novalidate>
             <div>
-                <label for="taskInput">Tehtävä:</label>
+                <label for="taskInput">Lisää idea:</label>
                 <input type="text" id="taskInput" maxlength="100" autocomplete="off">
                 <small id="taskError" style="color:#e74c3c;"></small>
             </div>
             <div>
-                <label for="prioritySelect">Prioriteetti:</label>
-                <select id="prioritySelect">
-                    <option value="normal">Normaali</option>
-                    <option value="high">Korkea</option>
-                    <option value="low">Matala</option>
+                <label for="formatSelect">Inspiraatioesittelyn muoto:</label>
+                <select id="formatSelect">
+                    <option value="text">Teksti</option>
+                    <option value="photo">Kuva</option>
+                    <option value="link">Linkki</option>
+                    <option value="audio">Musiikki/Ääni</option>
                 </select>
             </div>
-            <div>
-                <label for="dueDate">Eräpäivä:</label>
-                <input type="date" id="dueDate">
-            </div>
-            <button type="submit">➕ Lisää tehtävä</button>
+            <button type="submit">➕ Lisää idea</button>
         </form>
 
         <div>
             <span id="activeCount">0</span> aktiivista
-            <button type="button" class="filter-btn active" data-filter="all">Kaikki</button>
-            <button type="button" class="filter-btn" data-filter="active">Aktiiviset</button>
-            <button type="button" class="filter-btn" data-filter="done">Tehdyt</button>
+            <button type="button" class="filter-btn" data-filter="all">Kaikki</button>
+            <button type="button" class="filter-btn" data-filter="photo">Kuvat</button>
+            <button type="button" class="filter-btn" data-filter="link">Linkit</button>
+            <button type="button" class="filter-btn" data-filter="audio">Musiikit/Äänet</button>
             <button type="button" id="clearDoneBtn">🗑️ Tyhjennä tehdyt</button>
         </div>
 
