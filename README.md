@@ -25,7 +25,7 @@ Listaa vähintään kolme sovellukseesi suunniteltua toimintoa:
 
 - **Julkaistu sovellus:** https://ideaboard-project-3.netlify.app
 - **GitHub-repositorio:** https://github.com/iva00001/Projekti-3_JS/blob/main/README.md
-- **Projektin videoesittely:** 
+- **Projektin videoesittely:** https://youtu.be/0bQM8vo-ri8 
 ## Tietoja sovelluksesta
 
 **[Idea board]** on verkkosovellus, johon voi lisätä inspiraatio kuvia, tekstiä, linkkejä toisille sivulle ja videoita
@@ -59,7 +59,7 @@ Pohdi työtäsi ja oppimisprosessiasi.
 - Mitä parantaisin, jos aikaa olisi enemmän? Lisäsisin audion ja ehkä tekisin niin että idea bord:in inspiraatiot voisi siirtää hiirellä kuin ne olisivat ideointi lappuja. Ja vielä jotta syöttämä teksti näkyisi kokonaan, jos se on pitkä.
 - Mitä opin HTML:stä, CSS:stä, JavaScriptistä ja DOM-skriptauksesta? Videoiden ja url-tiedostojen lisääminen sivustolle.
 - Mikä jäi epäselväksi tai mistä haluaisin oppia lisää? Miten voisi lisätä helpommin videon ilman sitä, että teen sen kokonaan koodilla. Eli tässä projektissa käytettyjen taitojen kehitys.
-- Oma arvio projektista: **8/10 pistettä**
+- Oma arvio projektista: **7/10 pistettä**
 
 ## Lähteet ja kiitokset
 
